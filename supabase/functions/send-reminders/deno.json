@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    "lib": ["dom", "dom.iterable", "deno.ns"],
+    "types": ["https://deno.land/x/supabase@1.0.0/function-types.d.ts"]
+  },
+  "importMap": "./import_map.json"
+}
